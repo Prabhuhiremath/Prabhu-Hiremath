@@ -1,0 +1,6 @@
+{
+  "name": "Namma RCB Anthem Player",
+  "description": "A beautifully animated Kannada anthem player for Royal Challengers Bengaluru (RCB) fans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
